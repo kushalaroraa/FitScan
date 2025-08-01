@@ -1,0 +1,114 @@
+body {
+    background-image: linear-gradient(135deg, #0c8cfd90, #a1e0ff);
+    background-size: cover;
+    background-repeat: repeat;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  /* Main heading */
+  .dancing-script-cursive {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-size: 5rem;
+    font-weight: 600;
+    color: #07142d;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 300px;
+  }
+  
+  /* Subtext container */
+  .container {
+    font-family: "Dancing Script", cursive;
+    font-size: 2rem;
+    font-weight: 200;
+    color: #07142d;
+    padding: 0px 10px;
+    border-radius: 0px;
+    background-color: rgba(255, 255, 255, 0.319);
+    text-align: center;
+    margin-top: -280px;
+  }
+  
+  .input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(60vh - 250px); /* adjusts for top content */
+  }
+  
+  /* Entry block centered and clean */
+  .entry {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    font-weight: 400;
+    color: #07142d;
+  
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    padding: 40px;
+    width: 450px;
+    text-align: center;
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Each label-input line */
+  .entry .form-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .entry label {
+    flex: 1;
+    padding-right: 40px;
+    font-weight:700;
+    align-items: center;
+  }
+  
+  .entry input {
+    flex: 2;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    align-items: center;
+  }
+  
+  /* Button styling */
+  .entry button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 255, 0.549);
+    border-radius: 20px;
+    font-size: large;
+    font-weight: 100;
+    color: #07142d;
+    border:#07142d;
+    cursor: pointer;
+    
+  }
+
+  .entry button:active {
+    transform: scale(0.96);
+    background-color: rgba(132, 229, 251, 0.796);
+    box-shadow: inset 0 2px 4px rgba(65, 223, 34, 0.104);
+  }
+
+  .chart {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #07142d;
+  }
+
+  .chart h3 {
+    font-size: larger;
+    font-weight: 800;
+  }
+  
